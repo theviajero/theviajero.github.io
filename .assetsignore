@@ -1,0 +1,6 @@
+.git
+.assetsignore
+wrangler.jsonc
+readme.md
+make-pdfs.sh
+index_fix_words.txt

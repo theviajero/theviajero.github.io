@@ -1,0 +1,12 @@
+// Cloudflare Worker that serves this static site (home + CV + projects list) at theviajero.com.
+// Deploy: npx wrangler@4.169.0 deploy
+{
+  "name": "theviajero",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "theviajero.com", "custom_domain": true },
+    { "pattern": "www.theviajero.com", "custom_domain": true }
+  ],
+  "assets": { "directory": "." }
+}

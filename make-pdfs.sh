@@ -21,5 +21,5 @@ print_pdf() {
   if command -v pdfinfo >/dev/null; then echo "$out: $(pdfinfo "$out" | awk '/^Pages/{print $2}') page(s)"; else echo "$out: written"; fi
 }
 
-print_pdf index.html    CVVic.pdf
-print_pdf index_es.html CVVices.pdf
+print_pdf cv/index.html    CVVic.pdf
+print_pdf cv/es/index.html CVVices.pdf

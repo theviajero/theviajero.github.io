@@ -1,40 +1,34 @@
-# theviajero.github.io — CV of Victor Hernandez
+# theviajero.com: home page, CV and projects of Victor Hernandez
 
-**Live site:** https://theviajero.github.io/ (English) · https://theviajero.github.io/index_es.html (Spanish)
-**PDFs:** https://theviajero.github.io/CVVic.pdf · https://theviajero.github.io/CVVices.pdf
+**Live:** https://theviajero.com (English) · https://theviajero.com/es/ (Spanish) · CV at `/cv/` and `/cv/es/`
 
 ## What is where
 
 | Path | Purpose |
 |---|---|
-| `index.html` | English CV. One self-contained page; the CSS is inline in `<style>`. |
-| `index_es.html` | Spanish CV. **Keep both pages in sync** — every content change goes in both. |
-| `CVVic.pdf`, `CVVices.pdf` | Print exports of the two pages. Generated files: never edit by hand. |
-| `make-pdfs.sh` | Regenerates both PDFs with headless Chrome. |
-| `css/`, `js/`, `img/`, `blog/`, `calculator/`, `pomodoro/`, `quotes/`, `weather/` | Legacy content from 2015, not linked from the CV. Safe to ignore. |
+| `index.html`, `es/index.html` | Home page (EN/ES): intro, CV buttons, project cards. Styles in `home.css`. |
+| `projects.json` | **The project list.** `home.js` renders one card per entry. Images go in `img/projects/`. |
+| `cv/index.html`, `cv/es/index.html` | The CV (EN/ES). One self-contained page each; keep both in sync. |
+| `CVVic.pdf`, `CVVices.pdf` | Print exports of the CV (`./make-pdfs.sh`). Kept at the root so old links still work. |
+| `index_es.html` | Redirect from the old Spanish CV address to `/cv/es/`. |
+| `wrangler.jsonc`, `.assetsignore` | Cloudflare Worker that serves the site; files listed in `.assetsignore` are not published. |
+| `blog/`, `calculator/`, `pomodoro/`, `quotes/`, `weather/`, `css/`, `js/`, `img/` | Legacy content from 2015, not linked. |
 
-## How to update the CV
+## Add a project
 
-1. Edit `index.html` and `index_es.html`. The content lives inside `<div id="content">`; contact links appear twice (the `print-only` header used by the PDF, and "About me"), so change them in both places. The PDF layout is the `@media print` block at the end of `<style>`.
-2. Preview locally: `open index.html`, or `python3 -m http.server` and browse to http://localhost:8000/.
-3. Regenerate the PDFs: `./make-pdfs.sh` (needs Google Chrome; ~10 s). Each PDF should stay at 2 pages — the script prints the page count.
-4. Commit and push to `master` (see Deploy).
+1. Add an entry to `projects.json` (`name`, `year`, `url`, `code`, `image`, `tags`, `description.en` / `description.es`).
+2. Put a 1200×630 image in `img/projects/` (the project's link-preview image works well).
+3. Deploy.
+
+## Update the CV
+
+Edit `cv/index.html` and `cv/es/index.html`, then `./make-pdfs.sh` (each PDF should stay at 2 pages).
 
 ## Deploy
 
-GitHub Pages publishes the **`master` branch, root folder** (repository Settings → Pages). Anything pushed to `master` is live about a minute later:
-
 ```bash
-git add -A
-git commit -m "Update CV"
+npx wrangler@4.169.0 deploy      # publishes to theviajero.com and www.theviajero.com
 git push origin master
 ```
 
-Verify: `curl -s https://theviajero.github.io/ | grep -o '<title>[^<]*'` should show the new title, and the build appears under https://github.com/theviajero/theviajero.github.io/deployments.
-
-`gh-pages` is an old branch that is **not** published; work on `master`.
-
-## Notes
-
-- "Enforce HTTPS" is off in the Pages settings. Turning it on is recommended; the site already answers on https.
-- Working notes, the achievements bank and the change history live outside this public repo.
+GitHub Pages still publishes `master` at theviajero.github.io; every page there redirects to theviajero.com.

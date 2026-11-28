@@ -1,0 +1,15 @@
+[
+  {
+    "id": "colciv",
+    "name": "colciv",
+    "year": 2026,
+    "url": "https://colciv.theviajero.com",
+    "code": "https://github.com/theviajero/colciv",
+    "image": "/img/projects/colciv.jpg",
+    "tags": ["Python", "Open data", "Canvas 2D", "ES/EN"],
+    "description": {
+      "en": "Colombia drawn as a 4X strategy map from real public data: terrain, cities, mines, oil, poverty and internet for every municipality. A Python pipeline over 30+ open sources and a static front end. Based on Andrej Karpathy's usaciv.",
+      "es": "Colombia dibujada como un mapa de juego de estrategia con datos públicos reales: terreno, ciudades, minas, petróleo, pobreza e internet de cada municipio. Una cadena de datos en Python sobre más de 30 fuentes abiertas y un frontend estático. Basado en usaciv de Andrej Karpathy."
+    }
+  }
+]

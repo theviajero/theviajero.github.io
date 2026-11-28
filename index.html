@@ -1,247 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<title>Victor Hernandez · Senior Backend &amp; Data Engineer</title>
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
-		<meta name="description" content="Victor Hernandez, senior backend and data engineer: Python, FastAPI, Django, Kubernetes, Azure and applied LLM systems in production. Based in Granada, Spain, open to remote or hybrid roles.">
-		<meta name='keywords' content="Victor Hernandez, Victor Andres Martinez Hernandez, backend engineer, data engineer, Python, FastAPI, Django, Kubernetes, Azure, LLM, Granada, Spain, CV, resume">
-		<meta name='author' content='Victor Hernandez'>
-		<link rel="alternate" hreflang="es" href="https://theviajero.github.io/index_es.html">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>if (location.hostname === "theviajero.github.io") location.replace("https://theviajero.com" + location.pathname + location.search + location.hash);</script>
+  <title>Victor Hernandez · Backend &amp; Data Engineer</title>
+  <meta name="description" content="Victor Hernandez, senior backend and data engineer in Granada, Spain. CV and personal projects.">
+  <meta name="author" content="Victor Hernandez">
+  <link rel="canonical" href="https://theviajero.com/">
+  <link rel="alternate" hreflang="en" href="https://theviajero.com/">
+  <link rel="alternate" hreflang="es" href="https://theviajero.com/es/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://theviajero.com/">
+  <meta property="og:title" content="Victor Hernandez · Backend & Data Engineer">
+  <meta property="og:description" content="CV and personal projects.">
+  <meta property="og:image" content="https://theviajero.com/img/projects/colciv.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23001f3f'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23fff' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/home.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="site-title">Victor Hernandez</div>
+    <nav class="links" aria-label="Main">
+      <a href="/cv/">CV</a>
+      <a href="#projects-title">Projects</a>
+      <a href="https://github.com/theviajero">GitHub</a>
+      <a href="https://www.linkedin.com/in/theviajero/">LinkedIn</a>
+      <a href="/es/" hreflang="es" lang="es">Español</a>
+    </nav>
+  </header>
 
-		<style type="text/css">
-			body { background: white; color: #001f3f; font-family: Georgia, serif; font-size: 17px; line-height: 1.6; word-spacing: 0.1em; margin: 0 auto; max-width: 1000px; }
-			#menu { margin: 0 auto; width: 92.5%; height: 5.5em; border-bottom: 1px solid #d0c8c0; }
-			#menu .site-title { float: left; font-size: 225%; color: #d0c8c0; letter-spacing: 0.15em; padding: 0.45em 0; text-transform: uppercase; margin-left: -0.05em; }
-			#menu ul.links { float: right; list-style-type: none; font-size: 85%; margin-top: 2.5em; }
-			#menu ul.links li { display: inline; margin: 0 0 0 0.8em; padding: 0; }
-			#menu a { border: none; color: #0074D9; }
-			#menu a:hover { border-bottom: 1px solid; }
-			#content { margin: 2em auto; width: 92.5%; max-width: 700px; }
-			h1, h2, p, ul { margin: 1em 0; }
-			p.gap { margin-top: 1.8em; }
-			p.subtitle { margin-top: 0; font-style: italic; }
-			a { text-decoration: none; border-bottom: 1px dotted; }
-			a:hover { border-bottom: 1px solid; }
-			a:link { color: #001f3f; }
-			a:visited { color: #0074D9; }
-			h1 a, h2 a { border-bottom: none; }
-			h1 a:hover, h1 a:link, h1 a:visited, h2 a:hover, h2 a:link, h2 a:visited { color: #001f3f; }
-			h1, h2 { font-weight: normal; letter-spacing: 0.02em; }
-			h2 { font-variant: small-caps; }
-			h1 { margin: 0 0 0 -0.05em; font-size: 200%; }
-			h2 { margin: 1.8em 0 -0.2em 0; font-size: 150%; }
-			h3 { margin: 1.5em 0 -0.5em 0; font-size: 100%; }
-			ul { padding: 0; list-style-type: disc; }
-			li { padding: 0; margin-left: 1.2em; margin-bottom: 0.5em; }
-			ol li { margin-left: -0.7em; }
-			blockquote { font-size: 90%; margin: 2em 0; padding: 0 1.5em; border-left: 1px dotted #001f3f; }
-			.sc { font-variant: small-caps; }
-			pre { overflow-x: auto; }
-			code { font-size: 92.5%; word-spacing: 0; }
-			.print-only { display: none; }
-			img { max-width: 100%; }
-			img.right { float: right; width: 40%; margin: 1.5em 0 1.5em 2em; }
-			.right-callout { float: right; width: 13em; font-size: 75%; font-style: italic; padding: 0.5em 0 0.5em 1.5em; border-left: 1px dotted #603000; margin-left: 1.5em; }
-			@media (max-width: 750px) {
-			body { font-size: 15px; }
-			}
-			@media (max-width: 615px) {
-			body { font-size: 13px; }
-			#menu { height: 7.5em; }
-			#menu .site-title { float: none; }
-			#menu ul.links { float: none; margin: -0.5em 0 0 -0.8em; }
-			h1 { margin-top: 0.5em 0; }
-			}
-			@media print {
-			.no-print { display: none; }
-			.print-only { display: block; }
-			a:link, a:visited { color: #603000; }
-			}
-			.highlight .hll { background-color: #ffffcc }
-			.highlight  { background: #ffffff; }
-			.highlight .c { color: #aaaaaa; font-style: italic }
-			.highlight .err { color: #FF0000; background-color: #FFAAAA }
-			.highlight .k { color: #0000aa }
-			.highlight .ch { color: #aaaaaa; font-style: italic }
-			.highlight .cm { color: #aaaaaa; font-style: italic }
-			.highlight .cp { color: #4c8317 }
-			.highlight .cpf { color: #aaaaaa; font-style: italic }
-			.highlight .c1 { color: #aaaaaa; font-style: italic }
-			.highlight .cs { color: #0000aa; font-style: italic }
-			.highlight .gd { color: #aa0000 }
-			.highlight .ge { font-style: italic }
-			.highlight .gr { color: #aa0000 }
-			.highlight .gh { color: #000080; font-weight: bold }
-			.highlight .gi { color: #00aa00 }
-			.highlight .go { color: #888888 }
-			.highlight .gp { color: #555555 }
-			.highlight .gs { font-weight: bold }
-			.highlight .gu { color: #800080; font-weight: bold }
-			.highlight .gt { color: #aa0000 }
-			.highlight .kc { color: #0000aa }
-			.highlight .kd { color: #0000aa }
-			.highlight .kn { color: #0000aa }
-			.highlight .kp { color: #0000aa }
-			.highlight .kr { color: #0000aa }
-			.highlight .kt { color: #00aaaa }
-			.highlight .m { color: #009999 }
-			.highlight .s { color: #aa5500 }
-			.highlight .na { color: #1e90ff }
-			.highlight .nb { color: #00aaaa }
-			.highlight .nc { color: #00aa00; text-decoration: underline }
-			.highlight .no { color: #aa0000 }
-			.highlight .nd { color: #888888 }
-			.highlight .ni { color: #880000; font-weight: bold }
-			.highlight .nf { color: #00aa00 }
-			.highlight .nn { color: #00aaaa; text-decoration: underline }
-			.highlight .nt { color: #1e90ff; font-weight: bold }
-			.highlight .nv { color: #aa0000 }
-			.highlight .ow { color: #0000aa }
-			.highlight .w { color: #bbbbbb }
-			.highlight .mb { color: #009999 }
-			.highlight .mf { color: #009999 }
-			.highlight .mh { color: #009999 }
-			.highlight .mi { color: #009999 }
-			.highlight .mo { color: #009999 }
-			.highlight .sa { color: #aa5500 }
-			.highlight .sb { color: #aa5500 }
-			.highlight .sc { color: #aa5500 }
-			.highlight .dl { color: #aa5500 }
-			.highlight .sd { color: #aa5500 }
-			.highlight .s2 { color: #aa5500 }
-			.highlight .se { color: #aa5500 }
-			.highlight .sh { color: #aa5500 }
-			.highlight .si { color: #aa5500 }
-			.highlight .sx { color: #aa5500 }
-			.highlight .sr { color: #009999 }
-			.highlight .s1 { color: #aa5500 }
-			.highlight .ss { color: #0000aa }
-			.highlight .bp { color: #00aaaa }
-			.highlight .fm { color: #00aa00 }
-			.highlight .vc { color: #aa0000 }
-			.highlight .vg { color: #aa0000 }
-			.highlight .vi { color: #aa0000 }
-			.highlight .vm { color: #aa0000 }
-			.highlight .il { color: #009999 }
-			@media print {
-			body { font-size: 12.5px; line-height: 1.45; }
-			#menu { height: auto; padding-bottom: 0.6em; }
-			#menu .site-title { display: none; }
-			h2 { margin-top: 1.2em; }
-			li { margin-bottom: 0.3em; }
-			}
-		 </style>
-	</head>
+  <main>
+    <section class="intro">
+      <h1>Senior backend &amp; data engineer.</h1>
+      <p>Python, FastAPI, Django, Kubernetes, Azure and applied LLM systems in production. Based in Granada, Spain; open to remote or hybrid roles.</p>
+      <p>Here you will find my CV and the small projects I build in my own time.</p>
+      <div class="actions">
+        <a class="button primary" href="/cv/">Read my CV</a>
+        <a class="button" href="/CVVic.pdf">Download PDF</a>
+      </div>
+    </section>
 
+    <h2 id="projects-title">Projects</h2>
+    <div id="projects" class="projects" aria-live="polite"></div>
+    <noscript><p><a href="https://colciv.theviajero.com">colciv</a>: Colombia as a strategy map from public data.</p></noscript>
+  </main>
 
-	<body>
-
-<div id="container">
-
-<div id="menu">
- <div class="site-title">Victor Hernandez</div>
-
- <ul class="links no-print">
-  <li><a href="https://theviajero.github.io/" title="Home">Home</a></li>
-  <li><a href="mailto:victorliferock@gmail.com" title="Email me">Contact</a></li>
- </ul>
-
- <ul class="links print-only">
-  <li><a href="https://theviajero.github.io/">https://theviajero.github.io/</a></li>
-  <li><a href="mailto:victorliferock@gmail.com">victorliferock@gmail.com</a></li>
-  <li><a href="https://www.linkedin.com/in/theviajero/">linkedin.com/in/theviajero</a></li>
- </ul>
-
+  <footer>
+    <span>Victor Hernandez</span>
+    <a href="mailto:victorliferock@gmail.com">victorliferock@gmail.com</a>
+    <a href="https://github.com/theviajero">GitHub</a>
+    <a href="https://www.linkedin.com/in/theviajero/">LinkedIn</a>
+  </footer>
 </div>
-
-<div id="content">
-<h1><a href="https://theviajero.github.io/">Victor Hernandez</a></h1>
-<p class="subtitle">Senior Backend &amp; Data Engineer · Python · Applied LLM systems<br>Granada, Spain · Remote or hybrid</p>
-
-<blockquote>
-<p class='no-print' style='word-spacing: 0.13em;'><b>Go to:</b>
- <a href='#summary'>Summary</a> |
- <a href='#skills'>Skills</a> |
- <a href='#experience'>Experience</a> |
- <a href='#education'>Education</a> |
- <a href='#aboutme'>About me</a> |
- <a href='/CVVic.pdf' title='PDF version of this CV'>PDF</a> |
- <a href='/index_es.html' title='CV en español'>Español</a>
-</p>
-</blockquote>
-
-<h2 id='summary'>Summary</h2>
-
-<p>
-Backend and data engineer with 12 years of experience, the last 7 building a data-intensive SaaS platform: from a legacy monolith to microservices, large-scale data-collection pipelines and LLM features running in production. I own problems end to end, from understanding the need to designing, measuring and documenting the service. Open to remote or hybrid senior roles in backend, data or applied LLM engineering.
-</p>
-
-<h2 id='skills'>Skills</h2>
-
-<ul>
-  <li><b>Backend:</b> Python, FastAPI, Django, SQLAlchemy, Pydantic; REST API design with OpenAPI and contract testing.</li>
-  <li><b>Applied LLM engineering:</b> Azure OpenAI in production, prompt design and output validation, evaluation harnesses, cost and throughput tuning.</li>
-  <li><b>Data:</b> PostgreSQL, MySQL, MongoDB, OpenSearch, CosmosDB, DuckDB, Parquet, pandas; ETL and scheduled pipelines; large-scale data collection from third-party APIs.</li>
-  <li><b>Cloud and DevOps:</b> Azure, Kubernetes, Helm, Docker, Terraform, GitLab CI; observability with OpenTelemetry and Grafana.</li>
-  <li><b>Also:</b> Flask, Stripe, SAS, Hadoop (Impala, Hive), Power BI, IBM WebSphere and Domino, Linux and Windows administration.</li>
-  <li><b>Languages:</b> Spanish native; English and Portuguese fluent.</li>
-</ul>
-
-<h2 id='experience'>Experience</h2>
-
-<p><a href='https://primetag.com/'><b>Primetag</b></a> (Portugal, remote) &ndash;
-Software Engineer (Backend &amp; Data) &ndash; October 2019 to present</p>
-<p class="subtitle">Marketing-analytics SaaS platform.</p>
-
-<ul>
-  <li><b>LLM features (2024 to present).</b> Built the platform's LLM analysis pipelines on Azure OpenAI from proof of concept to production, including automated alerts and the evaluation study that set the feature's cost limits. Core backend engineer on the platform's LLM assistant, scaling its analysis to millions of records.</li>
-  <li><b>New services (2024 to present).</b> Designed and built a new microservice end to end. One of the main contributors to the core campaign service and several supporting services.</li>
-  <li><b>Data collection (2021 to 2024).</b> Core engineer of the pipelines that collect social data at scale: Kubernetes workers and scheduled jobs, message queues, media processing, rate limiting against third-party providers. Expanded coverage to new markets on four continents.</li>
-  <li><b>Legacy platform, reporting and reliability (2019 to present).</b> Backend of the original Django application, including payments, third-party API upgrades and its migration to Kubernetes. Report generation and client-facing reporting APIs. Go-to engineer for client-facing incidents, from diagnosis to root-cause write-up.</li>
-</ul>
-
-<p><a href='https://www.grupobancolombia.com'><b>Grupo Bancolombia</b></a> (Colombia) &ndash;
-Software Developer, then Analyst &ndash; August 2015 to September 2019</p>
-<p class="subtitle">Colombia's largest bank.</p>
-
-<ul>
-  <li>Analytics and automation for business teams: data mining with SAS, Hadoop (Impala, Hive), SQL Server and DB2; process automation and reporting in Python; dashboards in Power BI and Qlik.</li>
-  <li>Internal web applications and APIs with Python and Flask.</li>
-</ul>
-
-<p><a href='http://www.tsgroup.com.co'><b>TSGroup</b></a> (Colombia) &ndash;
-Systems Analyst &ndash; March 2014 to July 2015</p>
-<p class="subtitle">IT services company.</p>
-
-<ul>
-  <li>Linux and Windows infrastructure, automated provisioning for large-scale deployments, IBM WebSphere Portal and Domino support.</li>
-</ul>
-
-<p><b>Autolarte</b> (Colombia) &ndash;
-IT Support Assistant &ndash; July 2013 to January 2014</p>
-
-<ul>
-  <li>End-user support, Zimbra mail and internal chat administration, and the rollout of an Asterisk phone system.</li>
-</ul>
-
-<h2 id='education'>Education</h2>
-
-<ul>
-  <li>Bachelor's degree in Informatics Engineering, Universidad Católica del Norte (UCN), Colombia, 2020.</li>
-  <li>Associate Degree in Applied Science in Computer Networking Technology, <a href='https://www.sena.edu.co/'>SENA</a>, Colombia, 2013.</li>
-</ul>
-
-<h2 id='aboutme'>About me</h2>
-
-<p>
-From Medellín, Colombia, living in Granada, Spain. I run, travel, and tinker with a Raspberry Pi home server.
-You can also find me on <a href="https://www.linkedin.com/in/theviajero/">LinkedIn</a>.
-</p>
-
-</div>
-
-</div>
-
+<script src="/home.js" defer></script>
 </body>
 </html>
